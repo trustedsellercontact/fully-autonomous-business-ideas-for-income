@@ -1,0 +1,10 @@
+node_modules/
+.env*
+# Generated output
+reports/
+shots/
+# Private: real stores' contact details and problems found. Never commit to a public repository.
+results.json
+verify.js
+first-13-messages.md
+*.tgz
